@@ -1,0 +1,21 @@
+{
+    "schemaVersion": 1,
+    "id": "${id}",
+    "version": "${version}",
+    "name": "${name}",
+    "description": "Shows the server you're on in your Discord status.",
+    "authors": [
+        "brownie"
+    ],
+    "license": "MIT",
+    "environment": "client",
+    "entrypoints": {
+        "client": [
+            "com.serverstatus.ServerStatus"
+        ]
+    },
+    "depends": {
+        "minecraft": "1.8.9",
+        "fabricloader": ">=0.17"
+    }
+}
